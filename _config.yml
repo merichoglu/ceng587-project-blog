@@ -1,0 +1,11 @@
+title: Real-Time Reinhard Tone Mapping in CUDA
+description: Blog Post for CENG587 HDR Imaging Term Project by Meriç Buğra Haliloğlu 2580629
+theme: jekyll-theme-cayman
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
